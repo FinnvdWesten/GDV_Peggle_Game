@@ -42,3 +42,4 @@ Doel = 1 miljoen punten krijgen
 
 
 ### Level schets
+![alt text](<legends never dieeeeeee.png>)
