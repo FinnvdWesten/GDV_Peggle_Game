@@ -32,7 +32,7 @@ De speler scoort punten door een afvalzak te schieten tegen allemaal appels
 
 ### Gameplaykern
 
-Bal = Afvalzak
+Bal = Muntje
 Bumps = Appels
 Score = Euro's
 Doel = 1 miljoen punten krijgen
