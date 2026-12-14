@@ -53,3 +53,7 @@ Cannon is munten rolletje geworden
 
 ### Kanon aimen en schieten met line
 ![alt text](1bfc5b91-0e2a-432e-b190-e3fb29644d78.gif)
+
+
+### Combo met de peggles
+![alt text](9a6e6fa1-61a1-4e97-a3dd-59eaab86cc16.gif)
