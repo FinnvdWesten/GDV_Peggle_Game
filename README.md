@@ -43,3 +43,13 @@ Doel = 1 miljoen punten krijgen
 
 ### Level schets
 ![alt text](<legends never dieeeeeee.png>)
+
+
+### Aanpassingen level schets:
+Peggles zijn diamanten geworden
+Ballen zijn munten geworden
+Cannon is munten rolletje geworden
+
+
+### Kanon aimen en schieten met line
+![alt text](1bfc5b91-0e2a-432e-b190-e3fb29644d78.gif)
